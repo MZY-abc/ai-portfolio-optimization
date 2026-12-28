@@ -1,0 +1,16 @@
+# Secrets
+api_key.txt
+.env
+.env.*
+
+# Local runtime files
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+.venv/
+
+# Local manuscript files
+Optimal_portfolio_AI*.pdf
+_paper_extracted.txt
